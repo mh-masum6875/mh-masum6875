@@ -4,7 +4,7 @@
 
 <br>
 
-I build computer vision systems that run on live camera feeds, and I research how to make detection models small enough for devices with very little memory and power.
+I help small teams ship object detection that runs fast on the hardware they already have. I train, measure and deploy detection models, and I show the numbers behind every claim.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mh--masum6875.github.io-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mh-masum6875.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhmasum6875-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhmasum6875)
@@ -13,36 +13,54 @@ I build computer vision systems that run on live camera feeds, and I research ho
 
 </div>
 
-## At a glance
+## Work with me
+
+I take fixed-scope projects for small teams and agencies. Each one has a set list of deliverables and a set timeline, agreed before work starts. Prices are on request.
+
+| Offer | What you send | What you get | Time |
+| --- | --- | --- | --- |
+| **YOLO fine-tune plus TensorRT export** | A labelled dataset and the GPU or device you plan to run on | Trained weights, ONNX and TensorRT files, an accuracy report on your validation split, measured latency, and a script that reproduces both | 5 working days |
+| **Latency and accuracy audit of a detection pipeline** | Access to the pipeline, or a recording of it running, and a validation set | A written report: where the time goes at each stage, accuracy on your data, and a ranked list of fixes with the expected gain of each | 3 working days |
+| **Dataset and evaluation check** | Your annotations and the script that produces your accuracy number | A report on label problems, format conversion errors and metric mistakes, with fixes for each | 2 working days |
+
+How I work:
+
+- Every speed or accuracy figure I give you comes from a run you can repeat, with the hardware, software versions and input size written next to it.
+- If I measure on my own machine it is an RTX 3050 laptop GPU with 4 GB of memory, and the report says so. For numbers on your hardware, I run the same script there.
+- You own the code, the weights and the report.
+- I work in English, from Kuala Lumpur (UTC+8), with a few hours of overlap with Europe and Australia each day.
+
+To start, email [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com) with your model, your target hardware and the problem. I reply within one working day.
+
+## Projects
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **CV Test Bench** | A web app for testing detection models on video and RTSP streams, with tracking, zones and alert rules. | [Code](https://github.com/mh-masum6875/cv-test-bench) · [Live demo](https://mh-masum6875.github.io/cv-test-bench/) |
+| **LightYolo-SSO** | An object detector for wireless sensor nodes. The architecture was found by search, scoring accuracy, size and speed together, and measured on a Raspberry Pi. | [Code](https://github.com/mh-masum6875/LightYolo-SSO) |
+| **Adaptive LightYolo-SSO** | The same detector with early exits, so easy inputs skip most of the network. | [Code](https://github.com/mh-masum6875/Adaptive-LightYolo-SSO) |
+| **Vision Field Notes** | My blog on practical computer vision and edge AI. | [Blog](https://mh-masum6875.github.io/vision-field-notes/) |
+
+## Open-source contributions
+
+I fix bugs in the tools computer vision teams use every day. 16 of my pull requests have been merged across 8 projects so far, including:
+
+- [Weighted-Boxes-Fusion](https://github.com/ZFTurbo/Weighted-Boxes-Fusion): three fixes to NMS and Soft-NMS results.
+- [SAHI](https://github.com/obss/sahi): two fixes, to image normalization and to multi-part annotations.
+- [Ultralytics](https://github.com/ultralytics/ultralytics), [CVAT](https://github.com/cvat-ai/cvat), [Roboflow Supervision](https://github.com/roboflow/supervision) and [Trackers](https://github.com/roboflow/trackers), [OpenCV](https://github.com/opencv/opencv) and [Kornia](https://github.com/kornia/kornia): fixes, tests and documentation.
+
+The full list is [here](https://github.com/pulls?q=is%3Apr+author%3Amh-masum6875+is%3Amerged+-user%3Amh-masum6875).
+
+## Background
 
 | | |
 | --- | --- |
-| **Industry** | AI Algorithm Engineer at Graymatics, Singapore, since September 2023. Production computer vision on 300+ live IP camera streams, with 80+ different analytics. |
-| **Research** | Fully funded Graduate Research Assistant at Universiti Malaya (MSc by research, thesis submitted). Focus: efficient detection for edge devices. |
+| **Industry** | AI Algorithm Engineer at Graymatics, Singapore, since September 2023. Production computer vision on live camera streams. |
+| **Research** | Graduate Research Assistant at Universiti Malaya (MSc by research, thesis submitted). Focus: efficient detection for edge devices. |
 | **Publications** | First author of a review paper in **IEEE Sensors Journal** (2025). Four papers published, two accepted, three under review. |
 | **Recognition** | Best Undergraduate Research Award, Dean's Award, First Class Honours (CGPA 3.70 out of 4.00). |
-| **Teaching** | Former English tutor at EF English Academy. Teaching assistant at UTM. |
 
-## Research
-
-| Project | What it does | Approach |
-| --- | --- | --- |
-| [**LightYolo-SSO**](https://github.com/mh-masum6875/LightYolo-SSO) | An object detector for wireless sensor nodes. The architecture was found with Sperm Swarm Optimization instead of by shrinking an existing model. | Architecture search that scores accuracy, FLOPs, size and speed together |
-| [**Adaptive LightYolo-SSO**](https://github.com/mh-masum6875/Adaptive-LightYolo-SSO) | The same detector with early exits, so easy inputs skip most of the network. | Confident samples leave early and skip most of the computation |
-
-## Applied computer vision
-
-More than 80 analytics across seven areas, each with example code and an explanation of the approach. Start with the **[portfolio guide](https://github.com/mh-masum6875/enterprise-computer-vision-solutions)**.
-
-| Area | What it covers | Repository |
-| --- | --- | --- |
-| Workplace safety | Protective gear checks, falls, loitering, danger zones | [workplace-safety-vision](https://github.com/mh-masum6875/workplace-safety-vision) |
-| Traffic | Lane and direction counting, day and night adaptation | [traffic-flow-analytics](https://github.com/mh-masum6875/traffic-flow-analytics) |
-| Maritime and subsea | Vessel identification, hull number OCR, reef surveys, smoke and fire | [maritime-subsea-vision](https://github.com/mh-masum6875/maritime-subsea-vision) |
-| Retail | Self-checkout checks and theft behaviour | [retail-loss-prevention-vision](https://github.com/mh-masum6875/retail-loss-prevention-vision) |
-| Food hygiene | Hairnets, handwashing, uncovered food | [food-hygiene-vision](https://github.com/mh-masum6875/food-hygiene-vision) |
-| Healthcare | In-bed restlessness, bed exits, posture | [patient-monitoring-vision](https://github.com/mh-masum6875/patient-monitoring-vision) |
-| Sanitation | Waste sorting and weight estimation, cleanliness | [waste-cleanliness-vision](https://github.com/mh-masum6875/waste-cleanliness-vision) |
+The work in these repositories is my own, built on public datasets and footage. None of it comes from an employer or a client.
 
 ## Selected publications
 
@@ -51,31 +69,12 @@ More than 80 analytics across seven areas, each with example code and an explana
 - **Factors Influencing the Adoption of IoT for E-Learning in Higher Educational Institutes in Developing Countries.** *Frontiers in Psychology*, 2022. [DOI](https://doi.org/10.3389/fpsyg.2022.915596)
 - **Edge AI-Driven Wireless Vision Sensor Networks for Collaborative Robotic Perception.** INTRAC 2025, Springer. Accepted, first author.
 
-The full list is on [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en), and the papers under review are on my [portfolio](https://mh-masum6875.github.io/#publications).
-
-## Experience
-
-| Role | Where | When |
-| --- | --- | --- |
-| AI Algorithm Engineer | Graymatics, Singapore | Sep 2023 to present |
-| Graduate Research Assistant | Universiti Malaya | Oct 2024 to present |
-| Research Assistant | Universiti Teknologi Malaysia | Aug 2020 to Sep 2023 |
-| AI Research and Development Intern | Maybank | Sep 2022 to Feb 2023 |
-| AI Development Intern | proceedit Trading (Expertel), remote | Jan to Aug 2022 |
-
-## Other projects
-
-- [**CV Test Bench**](https://github.com/mh-masum6875/cv-test-bench): a web app for testing vision models on RTSP streams and video, with alert rules and zones. [Live demo](https://mh-masum6875.github.io/cv-test-bench/).
-- [**Vision Field Notes**](https://mh-masum6875.github.io/vision-field-notes/): my blog on practical computer vision and edge AI, with new articles every week.
-- [**MetaTr@cker**](https://github.com/mh-masum6875/MetaTr-cker): a free, ad-free Android fitness tracker (Java, Firebase).
-- [**Bluetooth Robot Controller**](https://github.com/mh-masum6875/BluetoothController): a Flutter app that drives an Arduino robot.
-- [**Online School Management System**](https://github.com/mh-masum6875/Online-School-Management-System): school records, attendance and results (Java, Spring MVC, MySQL).
+The full list is on [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en).
 
 ## Skills
 
 **Computer vision and ML**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=flat-square)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
@@ -85,17 +84,7 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=v
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Triton](https://img.shields.io/badge/Triton-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-## Get in touch
-
-I'm open to computer vision and AI engineering roles, research collaborations and pilot projects. I'm especially interested in video analytics for ports and shipping.
-
-Email me at [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/mhmasum6875), or read more at [mh-masum6875.github.io](https://mh-masum6875.github.io).
