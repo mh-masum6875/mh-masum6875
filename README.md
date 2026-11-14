@@ -4,7 +4,7 @@
 
 <br>
 
-I help small teams ship object detection that runs fast on the hardware they already have. I train, measure and deploy detection models, and I show the numbers behind every claim.
+I build computer vision systems that run on live camera feeds, and I research how to make detection models small enough for devices with very little memory and power.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mh--masum6875.github.io-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mh-masum6875.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhmasum6875-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhmasum6875)
@@ -13,33 +13,28 @@ I help small teams ship object detection that runs fast on the hardware they alr
 
 </div>
 
-## Work with me
+## At a glance
 
-I take fixed-scope projects for small teams and agencies. Each one has a set list of deliverables and a set timeline, agreed before work starts. Prices are on request.
+| | |
+| --- | --- |
+| **Industry** | AI Algorithm Engineer at Graymatics, Singapore, since September 2023. Production computer vision on live camera streams. |
+| **Research** | Fully funded Graduate Research Assistant at Universiti Malaya (MSc by research, thesis submitted). Focus: efficient detection for edge devices. |
+| **Publications** | First author of a review paper in **IEEE Sensors Journal** (2025). Four papers published, two accepted, three under review. |
+| **Open source** | 16 pull requests merged into 8 computer vision projects, including Ultralytics, OpenCV, CVAT and SAHI. |
+| **Recognition** | Best Undergraduate Research Award, Dean's Award, First Class Honours (CGPA 3.70 out of 4.00). |
+| **Teaching** | Former English tutor at EF English Academy. Teaching assistant at UTM. |
 
-| Offer | What you send | What you get | Time |
-| --- | --- | --- | --- |
-| **YOLO fine-tune plus TensorRT export** | A labelled dataset and the GPU or device you plan to run on | Trained weights, ONNX and TensorRT files, an accuracy report on your validation split, measured latency, and a script that reproduces both | 5 working days |
-| **Latency and accuracy audit of a detection pipeline** | Access to the pipeline, or a recording of it running, and a validation set | A written report: where the time goes at each stage, accuracy on your data, and a ranked list of fixes with the expected gain of each | 3 working days |
-| **Dataset and evaluation check** | Your annotations and the script that produces your accuracy number | A report on label problems, format conversion errors and metric mistakes, with fixes for each | 2 working days |
+## Research
 
-How I work:
-
-- Every speed or accuracy figure I give you comes from a run you can repeat, with the hardware, software versions and input size written next to it.
-- If I measure on my own machine it is an RTX 3050 laptop GPU with 4 GB of memory, and the report says so. For numbers on your hardware, I run the same script there.
-- You own the code, the weights and the report.
-- I work in English, from Kuala Lumpur (UTC+8), with a few hours of overlap with Europe and Australia each day.
-
-To start, email [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com) with your model, your target hardware and the problem. I reply within one working day.
+| Project | What it does | Approach |
+| --- | --- | --- |
+| [**LightYolo-SSO**](https://github.com/mh-masum6875/LightYolo-SSO) | An object detector for wireless sensor nodes. The architecture was found with Sperm Swarm Optimization instead of by shrinking an existing model. | Architecture search that scores accuracy, FLOPs, size and speed together |
+| [**Adaptive LightYolo-SSO**](https://github.com/mh-masum6875/Adaptive-LightYolo-SSO) | The same detector with early exits, so easy inputs skip most of the network. | Confident samples leave early and skip most of the computation |
 
 ## Projects
 
-| Project | What it is | Links |
-| --- | --- | --- |
-| **CV Test Bench** | A web app for testing detection models on video and RTSP streams, with tracking, zones and alert rules. | [Code](https://github.com/mh-masum6875/cv-test-bench) · [Live demo](https://mh-masum6875.github.io/cv-test-bench/) |
-| **LightYolo-SSO** | An object detector for wireless sensor nodes. The architecture was found by search, scoring accuracy, size and speed together, and measured on a Raspberry Pi. | [Code](https://github.com/mh-masum6875/LightYolo-SSO) |
-| **Adaptive LightYolo-SSO** | The same detector with early exits, so easy inputs skip most of the network. | [Code](https://github.com/mh-masum6875/Adaptive-LightYolo-SSO) |
-| **Vision Field Notes** | My blog on practical computer vision and edge AI. | [Blog](https://mh-masum6875.github.io/vision-field-notes/) |
+- [**CV Test Bench**](https://github.com/mh-masum6875/cv-test-bench): a web app for testing vision models on RTSP streams and video, with tracking, zones and alert rules. [Live demo](https://mh-masum6875.github.io/cv-test-bench/).
+- [**Vision Field Notes**](https://mh-masum6875.github.io/vision-field-notes/): my blog on practical computer vision and edge AI.
 
 ## Open-source contributions
 
@@ -51,17 +46,6 @@ I fix bugs in the tools computer vision teams use every day. 16 of my pull reque
 
 The full list is [here](https://github.com/pulls?q=is%3Apr+author%3Amh-masum6875+is%3Amerged+-user%3Amh-masum6875).
 
-## Background
-
-| | |
-| --- | --- |
-| **Industry** | AI Algorithm Engineer at Graymatics, Singapore, since September 2023. Production computer vision on live camera streams. |
-| **Research** | Graduate Research Assistant at Universiti Malaya (MSc by research, thesis submitted). Focus: efficient detection for edge devices. |
-| **Publications** | First author of a review paper in **IEEE Sensors Journal** (2025). Four papers published, two accepted, three under review. |
-| **Recognition** | Best Undergraduate Research Award, Dean's Award, First Class Honours (CGPA 3.70 out of 4.00). |
-
-The work in these repositories is my own, built on public datasets and footage. None of it comes from an employer or a client.
-
 ## Selected publications
 
 - **Toward Efficient and Accurate Anomaly Detection in Wireless Sensor Networks: A Review.** *IEEE Sensors Journal*, 2025. First author. [DOI](https://doi.org/10.1109/JSEN.2025.3618906)
@@ -69,7 +53,17 @@ The work in these repositories is my own, built on public datasets and footage. 
 - **Factors Influencing the Adoption of IoT for E-Learning in Higher Educational Institutes in Developing Countries.** *Frontiers in Psychology*, 2022. [DOI](https://doi.org/10.3389/fpsyg.2022.915596)
 - **Edge AI-Driven Wireless Vision Sensor Networks for Collaborative Robotic Perception.** INTRAC 2025, Springer. Accepted, first author.
 
-The full list is on [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en).
+The full list is on [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en), and the papers under review are on my [portfolio](https://mh-masum6875.github.io/#publications).
+
+## Experience
+
+| Role | Where | When |
+| --- | --- | --- |
+| AI Algorithm Engineer | Graymatics, Singapore | Sep 2023 to present |
+| Graduate Research Assistant | Universiti Malaya | Oct 2024 to present |
+| Research Assistant | Universiti Teknologi Malaysia | Aug 2020 to Sep 2023 |
+| AI Research and Development Intern | Maybank | Sep 2022 to Feb 2023 |
+| AI Development Intern | proceedit Trading (Expertel), remote | Jan to Aug 2022 |
 
 ## Skills
 
@@ -88,3 +82,17 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=v
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+## Work with me
+
+Outside my job and research I take a small number of fixed-scope computer vision projects for small teams and agencies:
+
+- YOLO fine-tune plus TensorRT export, in 5 working days
+- Latency and accuracy audit of a detection pipeline, in 3 working days
+- Dataset and evaluation check, in 2 working days
+
+What you send, what you get and how I work are on my [portfolio](https://mh-masum6875.github.io/#work). Prices are on request.
+
+## Get in touch
+
+I'm open to project work and research collaborations. Email me at [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/mhmasum6875), or read more at [mh-masum6875.github.io](https://mh-masum6875.github.io).
