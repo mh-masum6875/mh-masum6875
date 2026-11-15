@@ -85,13 +85,14 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=v
 
 ## Work with me
 
-Outside my job and research I take a small number of fixed-scope computer vision projects for small teams and agencies:
+Outside my job and research I take a small number of computer vision projects for small teams and agencies. The jobs I take most often:
 
-- YOLO fine-tune plus TensorRT export, in 5 working days
-- Latency and accuracy audit of a detection pipeline, in 3 working days
-- Dataset and evaluation check, in 2 working days
+- YOLO fine-tune and TensorRT export, about 5 working days
+- Latency and accuracy audit of a detection pipeline, about 3 working days
+- Dataset and evaluation check, about 2 working days
+- Custom models and full camera pipelines, scoped after a call
 
-What you send, what you get and how I work are on my [portfolio](https://mh-masum6875.github.io/#work). Prices are on request.
+The details are on my [portfolio](https://mh-masum6875.github.io/#work). Prices are on request.
 
 ## Get in touch
 
