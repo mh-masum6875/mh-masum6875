@@ -96,4 +96,4 @@ The details are on my [portfolio](https://mhmasum.dev/#work). Prices are on requ
 
 ## Get in touch
 
-I'm open to project work and research collaborations. Email me at [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/mhmasum6875), or read more at [mh-masum6875.github.io](https://mhmasum.dev).
+I'm open to project work and research collaborations. Email me at [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/mhmasum6875), or read more at [mhmasum.dev](https://mhmasum.dev).
