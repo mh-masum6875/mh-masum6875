@@ -6,7 +6,7 @@
 
 I build computer vision systems that run on live camera feeds, and I research how to make detection models small enough for devices with very little memory and power.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mh--masum6875.github.io-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mh-masum6875.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mhmasum.dev-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mhmasum.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhmasum6875-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhmasum6875)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/Email-mhmasum6875@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhmasum6875@gmail.com)
@@ -33,8 +33,8 @@ I build computer vision systems that run on live camera feeds, and I research ho
 
 ## Projects
 
-- [**CV Test Bench**](https://github.com/mh-masum6875/cv-test-bench): a web app for testing vision models on RTSP streams and video, with tracking, zones and alert rules. [Live demo](https://mh-masum6875.github.io/cv-test-bench/).
-- [**Vision Field Notes**](https://mh-masum6875.github.io/vision-field-notes/): my blog on practical computer vision and edge AI.
+- [**CV Test Bench**](https://github.com/mh-masum6875/cv-test-bench): a web app for testing vision models on RTSP streams and video, with tracking, zones and alert rules. [Live demo](https://mhmasum.dev/cv-test-bench/).
+- [**Vision Field Notes**](https://blog.mhmasum.dev/): my blog on practical computer vision and edge AI.
 
 ## Open-source contributions
 
@@ -53,7 +53,7 @@ The full list is [here](https://github.com/pulls?q=is%3Apr+author%3Amh-masum6875
 - **Factors Influencing the Adoption of IoT for E-Learning in Higher Educational Institutes in Developing Countries.** *Frontiers in Psychology*, 2022. [DOI](https://doi.org/10.3389/fpsyg.2022.915596)
 - **Edge AI-Driven Wireless Vision Sensor Networks for Collaborative Robotic Perception.** INTRAC 2025, Springer. Accepted, first author.
 
-The full list is on [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en), and the papers under review are on my [portfolio](https://mh-masum6875.github.io/#publications).
+The full list is on [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en), and the papers under review are on my [portfolio](https://mhmasum.dev/#publications).
 
 ## Experience
 
@@ -92,8 +92,8 @@ Outside my job and research I take a small number of computer vision projects fo
 - Dataset and evaluation check, about 2 working days
 - Custom models and full camera pipelines, scoped after a call
 
-The details are on my [portfolio](https://mh-masum6875.github.io/#work). Prices are on request.
+The details are on my [portfolio](https://mhmasum.dev/#work). Prices are on request.
 
 ## Get in touch
 
-I'm open to project work and research collaborations. Email me at [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/mhmasum6875), or read more at [mh-masum6875.github.io](https://mh-masum6875.github.io).
+I'm open to project work and research collaborations. Email me at [mhmasum6875@gmail.com](mailto:mhmasum6875@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/mhmasum6875), or read more at [mh-masum6875.github.io](https://mhmasum.dev).
