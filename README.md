@@ -20,7 +20,7 @@ I build computer vision systems that run on live camera feeds, and I research ho
 | **Industry** | AI Algorithm Engineer at Graymatics, Singapore, since September 2023. Production computer vision on live camera streams. |
 | **Research** | Fully funded Graduate Research Assistant at Universiti Malaya (MSc by research, thesis submitted). Focus: efficient detection for edge devices. |
 | **Publications** | First author of a review paper in **IEEE Sensors Journal** (2025). Four papers published, two accepted, three under review. |
-| **Open source** | 16 pull requests merged into 8 computer vision projects, including Ultralytics, OpenCV, CVAT and SAHI. |
+| **Open source** | 40 pull requests merged into 10 computer vision projects, including Ultralytics, OpenCV, CVAT and SAHI. |
 | **Recognition** | Best Undergraduate Research Award, Dean's Award, First Class Honours (CGPA 3.70 out of 4.00). |
 | **Teaching** | Former English tutor at EF English Academy. Teaching assistant at UTM. |
 
@@ -38,7 +38,7 @@ I build computer vision systems that run on live camera feeds, and I research ho
 
 ## Open-source contributions
 
-I fix bugs in the tools computer vision teams use every day. 16 of my pull requests have been merged across 8 projects so far, including:
+I fix bugs in the tools computer vision teams use every day. 40 of my pull requests have been merged across 10 projects so far, including:
 
 - [Weighted-Boxes-Fusion](https://github.com/ZFTurbo/Weighted-Boxes-Fusion): three fixes to NMS and Soft-NMS results.
 - [SAHI](https://github.com/obss/sahi): two fixes, to image normalization and to multi-part annotations.
